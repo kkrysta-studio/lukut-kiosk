@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鹿窟大圍捕</title>
+<meta name="claude:search" content="桌遊《鹿窟大圍捕》的展覽介紹網站。觀展者可以認識故事背景、1952 年鹿窟事件的史實、遊戲流程與規則，了解歷史如何轉化為桌遊規則，瀏覽 6 個角色、16 張時代事件卡與 21 款資源卡，並點按鈕讓山村進入宵禁。封面是夜間山村插畫，內頁以淺灰為底，用檸檬綠與藍色點綴，搭配網點與條紋，適合 iPad 瀏覽。Board game exhibition website, tabletop game introduction.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+/* 色票：中性灰 #ECEDEF（底色）、檸檬綠 #E7F1AB、薰衣草藍 #D0D9F5、天藍 #95B1EE、深夜藍 #364C84、炭灰 #333333。dot-*、dots 是細網點，lines 是斜條紋。明暗模式共用同一組 */
+:root{color-scheme:only light;--paper:#ECEDEF;--lemon:#E7F1AB;--pale:#D0D9F5;--sky:#95B1EE;--deep:#364C84;--ink:#333333;--dots:radial-gradient(circle,#95B1EE 1.35px,transparent 1.75px) 0 0/8px 8px,radial-gradient(circle,#95B1EE 1.35px,transparent 1.75px) 4px 4px/8px 8px,#fff;--edge:2px solid var(--ink);--dot-ivory:radial-gradient(circle,#D0D9F5 1.35px,transparent 1.75px) 0 0/8px 8px,radial-gradient(circle,#D0D9F5 1.35px,transparent 1.75px) 4px 4px/8px 8px,#ECEDEF;--lines:repeating-linear-gradient(135deg,#D0D9F5 0 7px,#ECEDEF 7px 14px);--r:clamp(24px,4vw,44px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h2,h3,h1,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}h2{font-size:clamp(30px,4.2vw,46px);font-weight:900;line-height:1.25;text-wrap:balance}h3{font-size:21px;font-weight:900;line-height:1.4}
+.band{padding:clamp(56px,7.5vw,92px) max(4vw,20px)}.in{max-width:1080px;margin:auto}.hd{text-align:center;margin-bottom:clamp(32px,4vw,48px)}.hd h2{display:inline;background:linear-gradient(transparent 64%,var(--lemon) 64% 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .15em}.hd p{max-width:34em;margin:14px auto 0;text-wrap:balance}
+.tag{display:block;width:118px;margin:0 auto 12px;padding-bottom:9px;border-bottom:2px solid;color:inherit}.logo{display:block;width:100%;fill:currentColor}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:26px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
+.todo{border:2px dashed var(--sky);border-radius:16px;padding:20px;font-size:16px;line-height:1.7}.todo b{display:block;font-weight:900;font-size:19px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="12 16 214 46"><path d="M 37.8 31 L 34.8 31 L 34.8 29.3 L 37.8 29.3 Z M 47 37.2 L 44 37.2 L 44 35.1 L 47 35.1 Z M 34.8 35.1 L 37.8 35.1 L 37.8 37.2 L 34.8 37.2 Z M 25.5 35.1 L 28.6 35.1 L 28.6 37.2 L 25.5 37.2 Z M 25.5 29.3 L 28.6 29.3 L 28.6 31 L 25.5 31 Z M 25.5 41.4 L 47.2 41.4 C 47.4 41.7 47.7 41.9 48.1 41.9 L 51.9 41.9 C 52.6 41.9 53.2 41.3 53.2 40.5 L 53.2 34.8 L 53.8 33.8 C 54.3 32.9 54 31.7 53.1 31.2 L 50.8 29.8 C 49.8 29.3 48.6 29.6 48 30.6 L 47.8 31 L 44 31 L 44 29.3 L 52.7 29.3 L 52.7 29.3 C 52.7 29.3 52.7 29.3 52.8 29.3 C 52.9 29.3 53 29.2 53.1 29.2 C 53.2 29.2 53.3 29.1 53.3 29 L 54.5 27.6 C 55.2 26.8 55.1 25.6 54.3 24.9 L 52.7 23.6 C 51.9 22.9 50.6 23 49.8 23.9 L 49.3 24.5 L 40.5 24.5 C 40.9 19.3 31.6 22.2 31.6 22.2 C 31 22.4 31.2 22.9 31.3 23.1 C 31.6 23.4 31.8 23.4 32.1 23.7 C 32.3 24 32.6 24.2 32.9 24.5 L 17.8 24.5 C 17.2 24.5 16.8 24.9 16.8 25.5 L 16.8 27.5 C 16.8 28.4 17.5 29.2 18.5 29.3 L 18.5 41.4 C 18.5 41.4 18.2 56.4 17.3 56.9 C 17.1 57.1 17 57.6 18 57.4 C 26.9 55.7 25.5 41.4 25.5 41.4  M 32.1 51.6 L 32.1 48.8 L 37.7 48.8 L 37.7 48.8 C 37.9 48.8 38.1 48.7 38.2 48.5 L 38.8 47.9 L 38.8 51.3 Z M 44.9 51.2 L 44.9 48.8 C 44.9 48.8 49.7 49.2 52.5 47.3 C 55.7 45.2 50.9 42.6 50.9 42.6 L 44.9 45.8 L 44.9 44.2 C 44.9 43.2 44.1 42.4 43.1 42.4 L 40.2 42.4 C 39.4 42.4 38.8 43 38.8 43.8 L 38.8 45 L 38 44.3 C 37.1 43.6 35.8 43.7 35 44.6 L 35 44.7 L 32.1 44.7 L 32.1 44 C 32.1 43 31.3 42.1 30.3 42.1 L 27.4 42.1 C 26.6 42.1 26 42.8 26 43.6 L 26 51.9 C 26 51.9 26 51.9 26 51.9 C 25.9 51.9 25.9 51.9 25.9 51.9 L 25.3 52 C 24.8 52.1 24.5 52.6 24.6 53 L 25.2 56 C 25.4 56.7 26 57.2 26.7 57.2 C 26.7 57.2 26.7 57.2 26.7 57.2 L 27.4 57.2 C 27.4 57.2 27.4 57.2 27.4 57.2 C 34.8 57.4 37.7 54.6 38.8 52.7 L 38.8 54.1 C 38.8 54.1 38.5 57.1 43.9 57.1 C 43.9 57.1 55.3 57.9 53.9 52.7 C 53.4 51 54.4 51.3 54.7 50.9 C 54.8 50.7 54.3 49.9 54.3 49.9 C 53.3 50.8 44.9 51.2 44.9 51.2  M 67 38.1 L 87.6 38.1 L 87.6 39.4 L 67 39.4 Z M 94 35.7 L 91.4 34.6 C 90.7 34.3 90 34.4 89.4 34.8 L 66.2 34.8 C 65.9 34.6 65.6 34.5 65.2 34.5 L 62.2 34.5 C 61.2 34.5 60.4 35.3 60.4 36.3 L 60.4 47.4 C 60.4 47.4 60.2 56.8 59.3 57.1 C 59.1 57.2 59 57.6 59.9 57.4 C 66.5 56.6 67.1 50.7 67 48.4 L 67 48.4 L 67 42.7 L 87.9 42.7 C 88.2 43 88.6 43.2 89 43.2 L 92.4 43.2 C 93.4 43.2 94.2 42.4 94.2 41.4 L 94.2 39.3 C 94.4 39.1 94.5 39 94.6 38.7 L 94.9 38 C 95.3 37.1 94.9 36.1 94 35.7  M 93 50.6 L 90.3 50.6 C 89.2 50.6 88.3 51.5 88.3 52.6 L 88.3 52.6 L 84.3 52.6 L 84.3 49.8 L 87.9 49.8 C 88.2 50 88.6 50.2 89 50.2 L 91.9 50.2 C 92.9 50.2 93.7 49.4 93.7 48.4 L 93.7 45.3 C 93.7 44.2 92.8 43.4 91.7 43.4 L 89.5 43.4 C 88.4 43.4 87.6 44.2 87.6 45.3 L 87.6 46.2 L 84.3 46.2 L 84.3 45 C 84.3 44 83.5 43.2 82.5 43.2 L 79.5 43.2 C 78.5 43.2 77.7 44 77.7 45 L 77.7 46.2 L 74.4 46.2 L 74.4 45.3 C 74.4 44.2 73.5 43.4 72.4 43.4 L 70.2 43.4 C 69.1 43.4 68.3 44.2 68.3 45.3 L 68.3 48.8 C 68.3 49.6 68.9 50.2 69.7 50.2 L 72.6 50.2 C 73.1 50.2 73.5 50 73.8 49.8 L 77.7 49.8 L 77.7 52.6 L 73.6 52.6 L 73.6 52.6 C 73.6 51.5 72.7 50.6 71.7 50.6 L 69 50.6 C 67.9 50.6 67 51.5 67 52.6 L 67 56.1 C 67 56.8 67.6 57.5 68.4 57.5 L 71.8 57.5 C 72.6 57.5 73.3 56.9 73.5 56.2 L 88.4 56.2 C 88.5 56.9 89 57.5 89.8 57.5 L 93.1 57.5 C 94.1 57.5 94.9 56.7 94.9 55.7 L 94.9 52.6 C 94.9 51.5 94.1 50.6 93 50.6  M 89.8 30.6 L 85.6 30.6 L 85.6 28.6 L 88.6 28.6 C 88.5 28.8 88.5 28.9 88.4 29.1 C 88.4 29.4 88.6 29.8 88.9 29.9 C 89.5 30.2 91 30.5 93.9 29.3 C 96.3 28.4 96.1 26.8 95.5 25.7 C 95.1 24.9 94.4 24.3 93.5 23.8 C 90.7 22.3 89.9 24.5 89.9 24.5 C 89.9 24.5 89.9 24.5 89.9 24.5 L 82.2 24.5 C 82.2 19.8 73.2 22.5 73.2 22.5 C 72.6 22.8 72.9 23.3 73 23.5 C 73.3 23.7 73.5 23.8 73.8 24 C 73.9 24.2 74.1 24.4 74.2 24.5 L 66.4 24.5 C 66.3 23.8 65.7 23.2 64.9 23.2 L 61.7 23.2 C 60.6 23.2 59.8 24 59.8 25.1 L 59.8 29.4 C 59.8 30.2 60.4 30.8 61.2 30.8 L 64.5 30.8 C 65.6 30.8 66.4 30 66.4 28.9 L 66.4 28.6 L 69.9 28.6 C 69.9 28.6 69.9 28.6 69.9 28.6 L 61.1 33.4 C 61 33.5 60.9 33.7 61 33.9 C 61.2 34.1 61.8 34.4 63.7 34.3 C 66.9 34.2 74.7 34.1 75.8 30.7 C 75.9 30.3 75.8 29.9 75.6 29.5 C 75.3 29.1 75 28.8 74.7 28.6 L 79.5 28.6 L 79.5 30.9 L 79.5 30.9 C 79.6 32.8 81.1 34.2 83 34.2 L 89.8 34.2 C 89.8 34.2 95.9 34.7 95 31.5 C 94.7 30.5 95.4 30.7 95.6 30.4 C 95.6 30.3 95.4 30 95.4 30 C 95.1 30.4 89.8 30.6 89.8 30.6  M 122.8 36.9 C 122.8 36.9 122.8 36.9 122.8 36.8 L 134.5 36.8 L 134.5 36.8 C 135 36.8 135.4 36.6 135.6 36.2 L 136.9 34.5 C 137.8 33.4 137.6 31.8 136.4 30.9 L 134.2 29.2 C 133.1 28.4 131.5 28.6 130.6 29.7 L 130 30.6 L 122.8 30.6 C 122.7 27.5 123 25.9 123.1 25.2 C 123.3 25 123.3 24.8 123.3 24.5 L 123.3 24.4 C 123.3 24 123.2 23.7 123 23.5 L 123 23.5 C 123 23.5 123 23.5 123 23.5 C 122.9 23.4 122.8 23.3 122.7 23.2 C 119.8 21.1 115.7 22.9 115.1 23.2 C 115 23.2 115 23.2 115 23.2 C 115 23.2 114.9 23.2 114.9 23.2 L 115 23.2 C 114.6 23.4 114.3 23.9 114.3 24.4 L 114.3 24.5 C 114.3 25.1 114.7 25.6 115.2 25.7 L 115.2 25.7 L 115 30.6 L 102.6 30.6 C 102.5 30.6 102.5 30.6 102.4 30.6 L 102.1 30.6 C 101.4 30.6 100.9 31.2 101 31.9 L 101.2 35.4 C 101.2 36.1 101.8 36.7 102.5 36.8 L 102.5 36.8 L 113.8 36.8 L 113.8 36.9 C 111.5 46.6 103.1 54.5 100.9 56.3 C 100.8 56.5 100.8 56.8 101.1 56.8 C 103.7 57.2 113.8 57.6 120.2 43.2 C 126 60.1 134.4 57.5 135.1 54.8 C 135.7 52.1 136.8 53.6 137.4 53.5 C 137.7 53.4 137.9 52.5 137.9 52.5 C 130.3 48.6 122.8 36.9 122.8 36.9  M 165 31.7 L 164.8 32.6 L 159.9 32.6 L 160 31.7 Z M 152.3 29.1 L 152.2 29.1 C 151.9 29.1 151.6 29.4 151.6 29.8 L 151.6 30.8 C 151.6 31.2 151.9 31.6 152.3 31.6 L 152.3 31.7 L 152.4 31.7 C 152.4 31.7 152.4 31.7 152.4 31.7 C 152.4 31.7 152.4 31.7 152.4 31.7 L 154.8 31.7 L 154.7 32.6 L 151.3 32.6 L 151.3 32.6 L 151.2 32.6 C 150.8 32.6 150.5 32.9 150.5 33.2 L 150.5 34.8 C 150.5 35.2 150.8 35.6 151.3 35.6 C 151.3 35.6 151.3 35.6 151.3 35.6 L 151.3 35.6 L 170.5 35.6 L 170.5 35.6 C 170.7 35.6 170.9 35.6 171.1 35.4 C 171.8 34.7 171.8 33.5 171.1 32.7 L 170.8 32.5 C 170.6 32.3 170.4 32.2 170.1 32.3 L 170.4 30.2 C 170.5 29.6 170.1 29 169.5 28.8 L 167.4 28.5 C 166.7 28.4 166.1 28.7 165.7 29.1 L 160.4 29.1 C 160.3 28.8 160.1 28.5 159.8 28.3 L 172.3 28.3 L 172.3 51.4 L 149.8 51.4 L 149.8 28.3 L 155.4 28.3 L 155.2 29.1 Z M 179 23.9 L 178 23.2 C 176.5 22 174.2 22.2 172.9 23.7 L 149.6 23.7 C 149.3 23.2 148.9 22.9 148.3 22.9 L 144.5 22.9 C 143.7 22.9 143.1 23.5 143.1 24.3 L 143.1 56.1 C 143.1 56.8 143.7 57.4 144.4 57.4 L 147.9 57.4 C 148.8 57.4 149.4 56.8 149.7 56.1 L 172.3 56.1 C 172.3 56.8 172.9 57.4 173.6 57.4 L 177.1 57.4 C 178.1 57.4 179 56.5 179 55.5 L 179 28.2 L 179.5 27.5 C 180.4 26.4 180.1 24.8 179 23.9  M 162 46.8 L 157.6 46.8 C 157.7 46.6 157.8 46.4 157.8 46.1 L 157.8 45.8 L 162 45.8 Z M 165.3 39.5 L 156.5 39.5 L 156.5 38.8 L 165.3 38.8 Z M 150.5 45.1 C 150.5 45.5 150.9 45.8 151.3 45.8 L 151.3 45.8 L 153.3 45.8 L 153.3 46.1 C 153.3 46.4 153.5 46.6 153.6 46.8 L 151.4 46.8 C 151.4 46.8 151.3 46.8 151.3 46.8 L 150.9 46.8 C 150.5 46.8 150.2 47.1 150.3 47.5 L 150.3 48.9 C 150.4 49.4 150.8 49.8 151.3 49.8 L 151.3 49.8 L 162 49.8 L 162 50 C 162 50.7 162.6 51.2 163.2 51.2 L 166.3 51.2 C 167 51.2 167.5 50.7 167.5 50 L 167.5 49.8 L 170.8 49.8 L 171.6 48.9 C 172 48.4 172 47.7 171.5 47.3 L 170.6 46.4 C 170.2 46.1 169.6 46.1 169.3 46.5 L 169 46.8 L 167.5 46.8 L 167.5 45.8 L 170.5 45.8 L 171.2 45.1 C 171.7 44.5 171.6 43.7 171.1 43.2 L 170.4 42.6 C 170 42.2 169.3 42.2 168.9 42.7 L 168.6 43 L 167.5 43 L 167.5 42.1 L 169.3 42.1 C 169.9 42.1 170.5 41.6 170.5 40.9 L 170.5 39.2 C 170.7 39.1 170.9 38.9 171 38.7 C 171.3 38 171 37.2 170.2 36.9 L 168.1 36 C 167.5 35.8 166.9 35.9 166.4 36.3 L 156.3 36.3 C 156.1 36.2 155.9 36.1 155.7 36.1 L 152.7 36.1 C 151.9 36.1 151.3 36.7 151.3 37.4 L 151.3 41.3 C 151.3 42 151.8 42.5 152.5 42.5 L 155.3 42.5 C 155.7 42.5 156 42.3 156.2 42 L 162 42 L 162 43 L 151.3 43 L 151.3 43 C 151.3 43 151.2 43 151.2 43 L 151 43 C 150.6 43 150.4 43.3 150.4 43.6 Z M 150.5 45.1  M 194.9 33.9 L 196.4 32.5 C 197.1 31.7 197.1 30.4 196.4 29.6 L 195 28.3 C 194.7 28 194.2 27.9 193.8 28.1 L 193.8 23.4 C 193.8 23.3 193.8 23.3 193.8 23.3 C 193.5 22.4 191.8 21.8 189.8 22 C 187.7 22.1 186 23 186 24 C 186.1 24.4 186.5 24.8 187.2 25.1 L 187.2 28.8 L 184.5 28.8 L 184.5 28.8 C 184.5 28.8 184.5 28.8 184.5 28.8 L 184 28.9 C 183.3 28.9 182.8 29.6 182.9 30.2 L 183.2 32.8 C 183.2 33.5 183.8 33.9 184.5 33.9 L 184.5 33.9 L 187.2 33.9 L 187.2 39 C 186 39.3 185 39.6 184.3 39.8 C 183.7 40 183.3 40.6 183.3 41.3 C 183.4 43.1 183.9 46.3 187.2 45.2 L 187.2 50.6 C 186.8 51 185.9 51.4 183.3 51.4 L 183.3 52.6 C 183.3 52.6 184.5 52.4 184.5 53.7 C 184.5 53.7 184.5 53.7 184.5 53.7 L 184.5 54.9 C 184.5 56.3 185.6 57.4 187 57.4 L 189.7 57.4 C 192 57.4 193.8 55.5 193.8 53.2 L 193.8 41.7 C 195.1 40.6 196 39.2 196.3 37.5 C 196.3 37.3 196 37 195.8 37.1 C 195.3 37.2 194.6 37.3 193.8 37.5 L 193.8 33.9 Z M 194.9 33.9  M 212.1 49.4 L 214.9 49.4 L 214.9 52 L 212.1 52 Z M 203 43.2 L 205.7 43.2 L 205.7 45 L 203 45 Z M 205.7 38.9 L 203 38.9 L 203 37.1 L 205.7 37.1 Z M 214.9 38.9 L 212.1 38.9 L 212.1 37.1 L 214.9 37.1 Z M 214.9 45 L 212.1 45 L 212.1 43.2 L 214.9 43.2 Z M 220.2 32.9 L 218.9 32.1 C 217.9 31.4 216.6 31.7 215.9 32.7 L 212.1 32.7 L 212.1 30.9 L 219.5 30.9 C 220 31 220.4 30.9 220.8 30.5 L 221.5 29.7 C 222.3 28.8 222.2 27.4 221.3 26.6 L 220.1 25.5 C 219.8 25.2 219.3 25.2 218.9 25.3 C 219.1 24.8 219.2 24.2 218.9 23.7 C 218 21.7 214.4 22.2 212.9 22.5 C 212.6 22.5 212.5 22.8 212.6 23.1 C 213 23.8 213.7 24.9 214.6 25.7 L 212.1 25.7 L 212.1 24.1 C 212.1 24 212.1 24 212.1 24 C 212.1 23.9 212.1 23.8 212.1 23.7 C 212.1 22.7 210.4 22.1 208.4 22.2 C 206.4 22.4 204.9 23.3 204.9 24.3 C 205 24.6 205.3 25 205.7 25.2 L 205.7 25.7 L 197.9 25.7 L 197.9 25.8 C 197.9 25.8 197.9 25.7 197.8 25.7 L 197.6 25.8 C 196.9 25.9 196.4 26.5 196.5 27.2 L 196.8 29.9 C 196.9 30.5 197.4 30.9 197.9 30.9 L 197.9 30.9 L 205.7 30.9 L 205.7 32.7 L 202.3 32.7 C 201.9 32.4 201.4 32.1 200.8 32.1 L 198.8 32.1 C 197.6 32.1 196.7 33.1 196.7 34.2 L 196.7 55.7 C 196.7 56.6 197.5 57.4 198.4 57.4 L 201.3 57.4 C 202.2 57.4 203 56.6 203 55.7 L 203 49.4 L 205.7 49.4 L 205.7 55.3 C 205.7 56.3 206.5 57.1 207.5 57.1 L 210.3 57.1 C 211.3 57.1 212.1 56.3 212.1 55.3 L 212.1 53.4 C 212.1 53.4 212.7 53.3 212.8 53.4 C 212.9 53.4 212.9 53.4 212.9 53.4 L 212.9 55.2 C 212.9 56.4 213.9 57.4 215.1 57.4 L 219.6 57.4 L 219.6 57.3 C 220.4 57.3 221.1 56.5 221.1 55.7 L 221.1 36.9 C 221.9 35.5 221.5 33.8 220.2 32.9 "/></symbol><symbol id="h" viewBox="0 0 170 110" overflow="visible"><g stroke="#1d3344" stroke-width="3" stroke-linejoin="round"><path d="M16 48H154V108H16Z" style="fill:var(--wall,#fff6e6)"/><path d="M2 52Q15 42 24 16H146Q155 42 168 52Z" style="fill:var(--roof,#ffcaa6)"/><path d="M20 8H150V18H20Z" style="fill:var(--roof,#ffcaa6)"/><path d="M48 19l-7 32M72 19l-3 32M98 19l3 32M122 19l7 32" fill="none" stroke-width="2"/><path d="M76 66H102V108H76Z" style="fill:var(--door,#6c8ea8)"/><path d="M30 66H60V88H30ZM118 66H142V88H118Z" style="fill:var(--win,#ffd392)"/><path d="M45 66V88M130 66V88" stroke-width="2"/></g></symbol></svg>
+<style>
+/* 封面：第一版的夜間山村 */
+nav,.hero{--ink:#27292a;--cream:#faf1e0;--gold:#d7b750;color:var(--cream)}
+nav{transition:background .3s}nav.off{--ink:#333333;color:var(--ink);background:var(--paper);box-shadow:0 2px 0 var(--ink)}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);display:flex;align-items:center;gap:2px;padding:0 max(4vw,20px);min-height:64px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;display:flex;align-items:center;min-height:48px;padding:0 14px;font-size:16px;font-weight:700;text-decoration:none}nav .home{width:178px;padding:0;margin-right:auto}nav .pill{padding:0 24px;min-height:44px;margin-left:8px;background:var(--cream);color:var(--ink)}nav.off .pill{background:var(--ink);color:#fff}
+nav:not(.off) a:focus-visible,.hero a:focus-visible,.hero button:focus-visible{outline-color:var(--gold)}
+.hero{position:relative;height:clamp(660px,calc(100svh - 64px),980px);background:linear-gradient(#27292a,#435260 52%,#8a9fab 86%);overflow:hidden}
+.hero .scene{position:absolute;left:0;bottom:0;width:100%;height:62%;display:block}
+.top{position:relative;z-index:1;max-width:1080px;margin:auto;padding:clamp(26px,5vh,54px) max(4vw,20px) 0;display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+@media(min-width:1180px){.top{padding-inline:0}}
+h1{width:min(72%,740px)}h1 .logo{fill:var(--cream)}
+.say{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:10px;margin:min(2vw,19px) 0 0}.say span{writing-mode:vertical-rl;font-weight:700;font-size:clamp(18px,2.1vw,24px);line-height:1.3;letter-spacing:.14em}
+.under{position:absolute;z-index:1;left:0;right:0;bottom:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:0 20px}.under .pill{background:var(--cream);color:var(--ink)}#curfew{background:var(--gold)}
+.lit{opacity:var(--l,1);transition:opacity 1s}.night{--l:0}.hero::after{content:"";position:absolute;inset:0;background:#14181c;opacity:0;transition:opacity 1.2s;pointer-events:none}.night.hero::after{opacity:.24}
+@media(max-width:700px){.top{flex-direction:column;gap:14px}h1{width:100%}.say{align-self:flex-end;margin:0}.say span{font-size:17px}nav .home{width:140px;margin-right:12px}}
+</style>
+<nav aria-label="網站導覽"><a class="home" href="#top" aria-label="鹿窟大圍捕，回到最上方"><svg class="logo" viewBox="12 16 214 46" aria-hidden="true"><use href="#logo" x="12" y="16" width="214" height="46"/></svg></a><a href="#story">故事</a><a href="#history">歷史</a><a href="#roles">角色</a><a href="#events">事件</a><a href="#goods">資源</a><a class="pill" href="#play">玩法</a></nav>
+<header class="hero" id="top"><div class="top"><h1 aria-label="鹿窟大圍捕"><svg class="logo" viewBox="12 16 214 46" aria-hidden="true"><use href="#logo" x="12" y="16" width="214" height="46"/></svg></h1>
+<p class="say"><span>每個人的背後</span><span>都藏著</span><span>不為人知的秘密</span></p></div>
+<svg class="scene" viewBox="0 0 1180 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="夜裡的鹿窟山村，石厝亮著燈火">
+<defs>
+<radialGradient id="ng"><stop stop-color="#f1d788" stop-opacity=".7"/><stop offset="1" stop-color="#f1d788" stop-opacity="0"/></radialGradient>
+<linearGradient id="nf" x2="0" y2="1"><stop stop-color="#cddbdf" stop-opacity="0"/><stop offset="1" stop-color="#cddbdf" stop-opacity=".35"/></linearGradient>
+<symbol id="nh" viewBox="0 0 170 110" overflow="visible">
+<path d="M14 48H156V108H14Z" fill="#a18c75"/><path d="M112 48H156V108H112Z" fill="#774b2a"/>
+<path d="M20 66h24v9H20zM50 80h20v9H50zM22 94h26v8H22zM120 88h22v9h-22z" fill="#392d21" opacity=".28"/>
+<path d="M2 52Q14 44 24 18Q86 24 146 18Q156 44 168 52Q86 58 2 52Z" fill="#8a392e"/><path d="M112 21Q132 20 146 18Q156 44 168 52Q142 55 118 55Z" fill="#392d21" opacity=".45"/>
+<path d="M20 20Q86 26 150 20L148 13Q86 19 22 13Z" fill="#a85e3d"/>
+<path d="M48 25l-7 29M72 26l-3 30M96 26l2 30" stroke="#392d21" stroke-opacity=".4" stroke-width="2"/>
+<path d="M78 66H102V108H78Z" fill="#392d21"/><path d="M28 64H62V88H28ZM122 64H146V84H122Z" fill="#392d21"/>
+<g class="lit"><ellipse cx="46" cy="78" rx="62" ry="44" fill="url(#ng)"/><path d="M31 67H59V85H31Z" fill="#f1d788"/><path d="M125 67H143V81H125Z" fill="#d7b750"/></g>
+<path d="M45 64V88M28 76H62M134 64V84" stroke="#392d21" stroke-width="3"/></symbol>
+<symbol id="nt" viewBox="0 0 60 120" overflow="visible"><path d="M27 70H33V120H27Z" fill="#392d21"/><path d="M30 0Q34 26 50 44Q42 46 40 45Q46 66 58 82Q30 92 2 82Q14 66 20 45Q18 46 10 44Q26 26 30 0Z" fill="#323536"/><path d="M30 0Q34 26 50 44Q42 46 40 45Q46 66 58 82Q46 86 38 87Q36 40 30 0Z" fill="#435260"/></symbol></defs>
+<path d="M0 130Q90 70 180 96T350 50Q430 8 520 60T700 72Q790 20 880 66T1060 60Q1130 60 1180 92V440H0Z" fill="#8a9fab" opacity=".55"/>
+<path d="M0 190Q120 110 240 150T470 112Q570 80 670 140T880 112Q1000 90 1180 172V440H0Z" fill="#435260"/>
+<path d="M0 190H1180V290H0Z" fill="url(#nf)"/>
+<path d="M0 252Q150 184 330 226T640 206Q800 184 930 226T1180 216V440H0Z" fill="#575836"/>
+<path d="M0 262Q150 198 330 240T640 220Q800 200 930 240T1180 232" fill="none" stroke="#6e7748" stroke-width="5"/>
+<use href="#nt" x="60" y="170" width="38" height="76"/><use href="#nt" x="96" y="156" width="44" height="88"/><use href="#nt" x="1000" y="156" width="42" height="84"/><use href="#nt" x="1046" y="164" width="36" height="72"/><use href="#nt" x="586" y="146" width="36" height="72"/>
+<use href="#nh" x="210" y="180" width="100" height="65"/><use href="#nh" x="460" y="164" width="108" height="70"/><use href="#nh" x="700" y="156" width="96" height="62"/><use href="#nh" x="880" y="180" width="104" height="67"/>
+<path d="M0 330Q200 260 420 296T800 282Q1000 262 1180 318V440H0Z" fill="#3d4041"/>
+<path d="M0 340Q200 272 420 308T800 294Q1000 274 1180 328V440H0Z" fill="#392d21"/>
+<path d="M610 440Q560 390 620 352T640 292L656 292Q664 330 650 356T680 440Z" fill="#774b2a"/>
+<use href="#nh" x="330" y="222" width="170" height="110"/><use href="#nh" x="690" y="212" width="190" height="123"/><use href="#nh" x="60" y="244" width="150" height="97"/><use href="#nh" x="980" y="230" width="150" height="97"/>
+<use href="#nt" x="262" y="226" width="56" height="112"/><use href="#nt" x="905" y="206" width="60" height="120"/>
+<path d="M0 408Q240 366 480 398T900 392Q1060 376 1180 400V440H0Z" fill="#27292a"/>
+</svg>
+<div class="under"><button class="pill" id="curfew" type="button" aria-pressed="false">宵禁開始</button><a class="pill" href="#story">遊戲介紹</a></div></header>
+
+<style>
+.facts{border-bottom:var(--edge)}.facts dd{color:var(--deep)}.facts dl{max-width:1080px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:34px 20px;text-align:center}.facts dl div+div{border-left:2px solid var(--ink)}.facts dt{font-weight:500}.facts dd{font-size:clamp(23px,3.6vw,38px);font-weight:900;line-height:1.3}
+@media(max-width:560px){.facts dl{padding:26px 8px}.facts dt{font-size:14px}.facts dd{font-size:18px}}
+</style>
+<section class="facts" aria-label="遊戲資訊"><dl><div><dt>玩家人數</dt><dd>3～6 人</dd></div><div><dt>遊戲時間</dt><dd>20～30 分鐘</dd></div><div><dt>適合年齡</dt><dd>12 歲以上</dd></div></dl></section>
+
+<style>
+.bento svg{background:var(--dots)}.bento li:nth-child(2) svg,.bento li:nth-child(3) svg{background:var(--lines)}
+.bento{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.bento li{position:relative;border-radius:var(--r);overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;background:var(--paper);border:var(--edge)}
+.bento li:nth-child(1),.bento li:nth-child(4){grid-column:span 3}.bento li:nth-child(2),.bento li:nth-child(3){grid-column:span 2}
+.bento div{padding:24px 28px 0}.bento h3{font-size:25px}.bento svg{display:block;width:100%;height:170px;margin-top:14px}
+@media(max-width:640px){.bento{grid-template-columns:1fr}.bento li:nth-child(n){grid-column:auto;min-height:0}}
+</style>
+<section class="band" id="story"><div class="in"><div class="hd"><span class="tag"><svg class="logo" viewBox="12 16 214 46" aria-hidden="true"><use href="#logo" x="12" y="16" width="214" height="46"/></svg></span><h2><span style="display:inline-block">鄰里間互相照應，</span><span style="display:inline-block">卻也互相提防</span></h2><p>1950 年代的鹿窟山區，籠罩在戒嚴體制之下。<br><span style="display:inline-block">街坊鄰居必須彼此扶持，才能撐過生活難關。</span></p></div>
+<ul class="bento">
+<li><div><h3>物資緊縮</h3><p>糧食與日用品不足，生活仰賴鄰里互助。</p></div><svg viewBox="0 0 560 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round"><path d="M-300 150H900V200H-300Z" fill="#D0D9F5"/><path d="M190 46Q170 100 184 154H290Q304 100 286 46Q238 58 190 46Z" fill="#fff"/><path d="M190 46Q210 34 202 14H274Q266 34 286 46Q238 58 190 46Z" fill="#E7F1AB"/><path d="M340 112H420Q416 154 392 154H368Q344 154 340 112Z" fill="#D0D9F5"/><path d="M340 112Q380 78 420 112Z" fill="#fff"/><path d="M100 154V92H156V154Z" fill="#95B1EE"/><path d="M112 92V76H144V92Z" fill="#D0D9F5"/></g><text x="238" y="124" text-anchor="middle" font-size="46" font-weight="900" fill="#333333">米</text></svg></li>
+<li><div><h3>宵禁森嚴</h3><p>夜間禁止外出，燈火與行動都受限制。</p></div><svg viewBox="0 0 360 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M180 56L70 170H290Z" fill="#fff" opacity=".85"/><g stroke="#333333" stroke-width="3" stroke-linejoin="round"><path d="M180-40V24" fill="none"/><path d="M160 58H200Q200 80 180 80T160 58Z" fill="#fff"/><path d="M126 58Q130 22 180 20Q230 22 234 58Z" fill="#364C84"/></g></svg></li>
+<li><div><h3>眼線密布</h3><p>線民遍布鄰里，日常言談也可能遭到檢舉。</p></div><svg viewBox="0 0 360 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round"><path d="M70 14H290V180H70Z" fill="#D0D9F5"/><path d="M86 30H274V180H86Z" fill="#333333"/><path d="M86 30H156V180H86ZM214 30H274V180H214Z" fill="#95B1EE"/><path d="M86 56h70M86 82h70M86 108h70M86 134h70M214 56h60M214 82h60M214 108h60M214 134h60"/><path d="M158 100Q185 72 212 100Q185 124 158 100Z" fill="#fff"/></g><circle cx="185" cy="99" r="9" fill="#333333"/></svg></li>
+<li><div><h3>鄰里相依</h3><p>村民彼此扶持，也彼此防備。</p></div><svg style="--wall:#fff;--roof:#95B1EE;--win:#E7F1AB;--door:#D0D9F5" viewBox="0 0 560 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M-300 150Q280 110 860 150V200H-300Z" fill="#D0D9F5" stroke="#333333" stroke-width="3"/><use href="#h" x="90" y="34" width="180" height="116"/><use href="#h" x="300" y="34" width="180" height="116"/></svg></li>
+</ul></div></section>
+
+<style>
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,5vw,64px);align-items:start}.vt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px}.vt>b{writing-mode:vertical-rl;font-size:19px;font-weight:900;letter-spacing:.2em;border-left:4px solid var(--sky);padding-left:8px;line-height:1.3;height:max-content}
+.num{display:flex;flex-wrap:wrap;gap:18px 40px;margin-top:26px}.num small{font-size:.36em;margin-left:.2em}.num b{display:block;font-size:clamp(50px,6.6vw,74px);font-weight:900;line-height:1.1;color:var(--deep)}
+.time li{display:grid;grid-template-columns:9.4em minmax(0,1fr);gap:16px;padding:15px 0;border-top:1px solid var(--sky)}.time li:last-child{border-bottom:1px solid var(--sky)}.time b{white-space:nowrap;color:var(--deep)}
+.time .key{background:var(--lemon);color:var(--ink);margin-inline:-14px;padding-inline:14px;border-radius:14px;border-color:transparent}.time .key b{color:inherit;font-weight:900}
+.note{font-size:15px;color:#5a5a5a;margin-top:22px;line-height:1.75}.note a{display:inline-block;padding:9px 0}
+#history{background:var(--deep);color:#fff}#history .hd h2{background:linear-gradient(var(--lemon),var(--lemon)) bottom/100% 4px no-repeat;padding:0 .1em .12em}#history .num b,#history .time li:not(.key) b{color:var(--lemon)}#history .note{color:var(--pale)}#history a:focus-visible{outline-color:var(--lemon)}
+.folk{margin-top:clamp(44px,5.5vw,68px)}.folk>h3{font-size:clamp(23px,2.7vw,30px);text-align:center;text-wrap:balance}.folk ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 24px;margin-top:26px}.folk li{border-top:3px solid var(--sky);padding-top:14px}.folk li h4{margin:0 0 4px;font-size:19px;font-weight:900;line-height:1.45;color:var(--lemon)}.folk li p{font-size:16px;line-height:1.75}
+@media(max-width:960px){.folk ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.folk ul{grid-template-columns:1fr}}
+@media(max-width:900px){.two{grid-template-columns:1fr}}@media(max-width:480px){.time li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band" id="history"><div class="in"><div class="hd"><h2>1952 年，鹿窟事件</h2></div><div class="two">
+<div class="vt"><b>事件概述</b><div><p>1952 年 12 月底，軍隊進入今日石碇、汐止與南港交界的山區圍捕。</p><p style="margin-top:10px">這是 1950 年代白色恐怖中，規模最大的政治案件之一。許多村民遭到逮捕、刑求與不當審判。</p>
+<div class="num"><p><b>896<small>人</small></b>遭圍捕及訊問</p><p><b>35<small>人</small></b>遭判處死刑</p></div>
+<p class="note">896 人依監察院 2017 年調查，35 人依紀念碑所載。各方統計範圍不同，死刑人數另有其他說法。</p></div></div>
+<div class="vt"><b>時間軸</b><div><ol class="time">
+<li><b>1949 年 5 月</b><span>臺灣開始戒嚴，同年底國民政府遷臺。</span></li>
+<li><b>1949 年 9 月</b><span>陳本江、陳通和等人在鹿窟建立基地。</span></li>
+<li class="key"><b>1952 年 12 月 29 日</b><span>軍隊夜間包圍山區，被捕村民多被帶往鹿窟菜廟（今光明寺）。</span></li>
+<li><b>1953 年 1 月 19 日</b><span>部隊撤離鹿窟，其他地區的逮捕持續至春天。</span></li>
+<li><b>2000 年 12 月 29 日</b><span>鹿窟事件紀念碑落成。</span></li>
+<li><b>2017 年 10 月</b><span>監察院公布調查報告。</span></li></ol>
+<p class="note">資料來源：<a href="https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/43292">監察院調查報告</a>、<a href="https://www.thenewslens.com/article/86494">關鍵評論網</a>、<a href="https://newtalk.tw/news/view/2017-10-20/101176">新頭殼</a></p></div></div>
+</div><div class="folk"><h3>受牽連的村民</h3><ul>
+<li><h4>牽連原因</h4><p>部分農民與礦工曾協助挑米、提供借宿。</p></li>
+<li><h4>入隊情形</h4><p>許多隊員教育程度不高，因脅迫、利誘或矇騙加入。</p></li>
+<li><h4>拘禁訊問</h4><p>村民被拘禁於菜廟，許多人指控遭到刑求。</p></li>
+<li><h4>審判與補償</h4><p>監察院認定審判程序不當。補償與賠償逾 7 億元，含鄰近基地案件。</p></li>
+</ul></div></div></section>
+
+<style>
+.turn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.turn li{display:flex;flex-direction:column;border:var(--edge);border-radius:var(--r);overflow:hidden}
+.turn .was{position:relative;background:var(--pale);padding:22px 24px 26px;border-bottom:2px solid var(--ink)}.turn .was::after{content:"";position:absolute;left:50%;bottom:-13px;width:22px;height:22px;margin-left:-11px;background:var(--pale);border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.turn small{display:block;font-size:15px;font-weight:700;color:var(--deep)}.turn .now{padding:32px 24px 26px}.turn .duo{height:140px;align-items:center;margin:0 0 18px}#idea .duo img{transform:none}.turn .duo .r{border-radius:50% 50% 0 0/36.4% 36.4% 0 0}.turn .duo .q{height:auto;width:112px;border-radius:11%}.turn .duo .w{height:auto;width:132px;max-width:calc(60% - 6px)}.turn .now p{font-size:16px;line-height:1.75;margin-top:6px}
+.core{max-width:24em;margin:clamp(40px,5vw,60px) auto 0;font-size:clamp(21px,2.7vw,29px);font-weight:900;line-height:1.6;text-align:center;text-wrap:balance}#idea .note{text-align:center;text-wrap:balance}
+@media(min-width:701px) and (max-width:960px){.turn{gap:12px}.turn .was,.turn .now{padding-inline:16px}.turn h3{font-size:18px}#idea .duo img{height:auto}}@media(max-width:700px){.turn{grid-template-columns:1fr}}
+</style>
+<section class="band" id="idea"><div class="in"><div class="hd"><h2>把歷史變成規則</h2><p><span style="display:inline-block">聚焦戒嚴時期普通人的處境，</span><span style="display:inline-block">將歷史轉化為遊戲中的選擇。</span></p></div>
+<ul class="turn">
+<li><div class="was"><small>當時的處境</small><h3>封山清查，物資匱乏</h3></div><div class="now"><div class="duo"><img class="r" data-i="back-event" alt="時代事件卡背面"><img class="w" data-i="b-front" alt="戒嚴警戒格正面"></div><small>遊戲裡</small><h3>時代事件卡、戒嚴警戒格</h3><p>全體玩家以有限手牌共同應對危機。失敗時警戒上升，象徵包圍網逐步收緊。</p></div></li>
+<li><div class="was"><small>當時的處境</small><h3>不同身分，不同求生門檻</h3></div><div class="now"><div class="duo"><img data-i="r-miner" alt="礦工角色卡"><img data-i="r-farmer" alt="茶農角色卡"></div><small>遊戲裡</small><h3>角色卡牌、資源卡牌</h3><p>資源卡取材自當時的物件。各角色須以 7 張手牌，湊齊專屬的獲勝條件。</p></div></li>
+<li><div class="was"><small>當時的處境</small><h3>人情互助，連坐指認</h3></div><div class="now"><div class="duo"><img class="q" data-i="s-sweetpotato" alt="蕃薯籤資源卡"><img class="q" data-i="s-letter" alt="匿名檢舉信資源卡"></div><small>遊戲裡</small><h3>公開支援、匿名舉報</h3><p>交出手牌能解除危機，卻延後自己的勝利。舉報則會增加他人的嫌疑。</p></div></li>
+</ul>
+<p class="core"><span style="display:inline-block">每個人為了守住</span><span style="display:inline-block">基本溫飽、</span><span style="display:inline-block">家人安全或</span><span style="display:inline-block">內心信念，</span><span style="display:inline-block">都必須在協助鄰里</span><span style="display:inline-block">與保護自己之間</span><span style="display:inline-block">做出取捨。</span></p>
+<p class="note">遊戲機制參考：《阿瓦隆》的隱藏身分，以及《臺北大空襲》將臺灣歷史轉為桌遊的方式。</p></div></section>
+
+<style>
+.line{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:end;gap:6px}
+.line button{border:0;background:none;padding:12px 4px 0;display:flex;flex-direction:column;align-items:center;gap:10px;border-radius:28px 28px 0 0}
+.line b{order:-1;white-space:nowrap;font-size:clamp(15px,2.7vw,18px);line-height:1.3;padding:6px clamp(7px,1.2vw,14px);border-radius:20px}.line img{height:clamp(110px,18vw,200px);max-width:100%;object-fit:contain;object-position:bottom;display:block}
+.line [aria-pressed=true]{background:var(--pale)}.line [aria-pressed=true] b{background:var(--ink);color:#fff}
+.who{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:clamp(22px,5vw,60px);border:var(--edge);padding:clamp(20px,3.4vw,40px);border-radius:0 0 var(--r) var(--r);align-items:center}
+.card{border:0;background:none;padding:0;display:block;width:100%}.card img{display:block;width:100%;border-radius:12px}
+.who h3{font-size:34px}.need{margin-top:16px}.need li{display:grid;grid-template-columns:5.2em minmax(0,1fr) 3em;gap:14px;align-items:center;padding:11px 0;border-top:1px solid var(--sky);font-weight:700}
+.need span{display:flex;gap:7px}.need i{width:30px;height:38px;border-radius:7px;background:var(--c);border:2px solid var(--ink)}.need em{font-style:normal;font-weight:900;text-align:right}
+@media(max-width:560px){.line{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}.line button{border-radius:24px}.who{grid-template-columns:1fr;margin-top:12px;border-radius:var(--r)}.who .card{max-width:220px;margin:auto}.need i{width:22px;height:30px}}
+</style>
+<section class="band" id="roles"><div class="in"><div class="hd"><span class="tag"><svg class="logo" viewBox="12 16 214 46" aria-hidden="true"><use href="#logo" x="12" y="16" width="214" height="46"/></svg></span><h2>六個人，六條求生路</h2><p>每個角色的獲勝條件不同。<br>（點選人物，查看所需資源）</p></div>
+<div class="line" id="line"></div><div class="who" id="who" aria-live="polite"></div></div></section>
+
+<style>
+.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+.rail button{flex:0 0 33.333%;scroll-snap-align:start;border:0;border-right:2px solid var(--ink);padding:0 22px;background:none;display:block}
+.rail img{display:block;width:100%;border-radius:50% 50% 0 0/36.4% 36.4% 0 0;filter:drop-shadow(0 0 0 var(--ink));box-shadow:0 0 0 2px var(--ink)}.rail img{margin:2px 0}
+.pager{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:30px;font-weight:700;font-size:18px}.pager button{width:52px;height:52px;border:2px solid var(--ink);border-radius:14px;background:#fff;font-size:22px;line-height:1}.pager i{display:inline-block;width:48px;height:2px;background:var(--ink);vertical-align:middle;margin:0 14px}
+@media(max-width:900px){.rail button{flex-basis:50%}}@media(max-width:560px){.rail button{flex-basis:84%}}
+</style>
+<section class="band" id="events"><div class="in"><div class="hd"><span class="tag"><svg class="logo" viewBox="12 16 214 46" aria-hidden="true"><use href="#logo" x="12" y="16" width="214" height="46"/></svg></span><h2>十六張卡，一個時代</h2><p><span style="display:inline-block">每回合翻開一張事件卡，資源不足即受懲罰。</span><span style="display:inline-block">（左右滑動瀏覽，點卡片可放大）</span></p></div>
+<div class="rail" id="rail" tabindex="0" aria-label="時代事件卡"></div>
+<div class="pager"><button id="prev" type="button" aria-label="上一張">←</button><span><span id="now">1</span><i></i>16</span><button id="next" type="button" aria-label="下一張">→</button></div></div></section>
+
+<style>
+#goods{padding-top:0;padding-inline:max(2.4vw,12px)}.panel{position:relative;max-width:1240px;margin:auto;border:var(--edge);border-radius:var(--r);padding:clamp(44px,6vw,72px) clamp(18px,5vw,72px)}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.tabs button{min-height:48px;padding:0 20px;border:2px solid var(--ink);border-radius:24px;background:none;font-weight:700}.tabs [aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}.grid img{border-radius:11%}
+.seal{position:absolute;right:clamp(8px,3vw,44px);top:-34px;width:clamp(96px,12vw,136px)}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.panel{padding-top:74px}}
+</style>
+<section class="band" id="goods"><div class="panel"><svg class="seal" viewBox="0 0 140 140" role="img" aria-label="共 84 張"><path id="scal" fill="#364C84"/><text x="70" y="78" text-anchor="middle" fill="#fff" font-size="42" font-weight="900">84</text><text x="70" y="102" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">張資源卡</text></svg>
+<div class="hd"><h2><span style="display:inline-block">一張證件、</span><span style="display:inline-block">一盞燈、</span><span style="display:inline-block">一封信</span></h2><p>21 款 1950 年代的物件，有些是日常用品，有些可能成為罪證。<br>（點選分類切換卡片，點卡片可放大）</p></div>
+<div class="tabs" id="tabs" role="group" aria-label="資源類別"></div><div class="grid" id="grid"></div></div></section>
+
+<style>
+
+.box{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:16px}.box li{grid-column:span 2;border:var(--edge);border-radius:28px;padding:22px 14px;text-align:center}.box li:nth-child(n+6){grid-column:span 10;display:flex;justify-content:center;gap:22px;align-items:center;padding:14px 26px}
+.pic{height:160px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.box img,.box svg{max-height:160px;max-width:100%}.box h3{font-size:18px}.box b{color:var(--deep);font-size:34px;font-weight:900;line-height:1.2}
+@media(max-width:700px){.box li{grid-column:span 5;padding:16px}.box li:nth-child(n+5){grid-column:span 10}}
+</style>
+<section class="band" id="box"><div class="in"><div class="hd"><h2>遊戲內容物</h2></div><ul class="box">
+<li><div class="pic"><img data-i="back-role" alt="角色卡牌背面" style="border-radius:6px"></div><h3>角色卡牌</h3><b>6</b></li>
+<li><div class="pic"><img data-i="back-event" alt="時代事件卡背面" style="border-radius:50% 50% 0 0/36.4% 36.4% 0 0"></div><h3>時代事件卡</h3><b>16</b></li>
+<li><div class="pic"><img data-i="back-res" alt="資源卡牌背面" style="border-radius:11%"></div><h3>資源卡牌</h3><b>84</b></li>
+<li><div class="pic"><img data-i="back-alert" alt="戒嚴警戒格背面" style="border-radius:6px"></div><h3>戒嚴警戒格</h3><b>1</b></li>
+<li><div class="pic"><svg viewBox="0 0 150 150" width="140" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round"><path d="M75 12L134 42L75 72L16 42Z" fill="#fff"/><path d="M75 72L134 42V106L75 138Z" fill="#95B1EE"/><path d="M75 72L16 42V106L75 138Z" fill="#D0D9F5"/></g><g fill="#333333"><ellipse cx="75" cy="42" rx="11" ry="6"/><ellipse cx="33" cy="70" rx="5" ry="8"/><ellipse cx="58" cy="112" rx="5" ry="8"/><ellipse cx="90" cy="114" rx="5" ry="8"/><ellipse cx="104.5" cy="90" rx="5" ry="8"/><ellipse cx="119" cy="66" rx="5" ry="8"/></g></svg></div><h3>六面骰</h3><b>1</b></li>
+<li><h3>嫌疑標記</h3><b>15</b></li>
+</ul></div></section>
+
+<style>
+#play{padding-inline:max(2.4vw,12px)}#play .panel{background:var(--dot-ivory);border-radius:0}#play .panel .hd p{width:max-content;max-width:100%;background:var(--paper);padding:2px 12px;border-radius:12px}
+.road{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(116px,16vw,170px) minmax(0,1fr);max-width:1000px;margin:0 auto 30px;row-gap:18px}
+.road .way{grid-column:2;grid-row:1/5}.way svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.way path{fill:none;stroke:var(--ink);stroke-width:42}.way path:nth-child(2){stroke:#fff;stroke-width:36}.way path:nth-child(3){stroke-width:3;stroke-dasharray:12 13}
+.road li{display:block;position:relative}.road .s{background:var(--paper);border:var(--edge);border-radius:28px;padding:24px 26px 26px}.road .s svg{display:block;width:100%;height:104px;margin-bottom:12px}
+.road .a{grid-column:1}.road .b{grid-column:3}.r1{grid-row:1}.r2{grid-row:2}.r3{grid-row:3}.r4{grid-row:4}.road .o{display:flex;align-items:center;justify-content:center}.road .o img{width:min(66%,210px);max-height:200px;object-fit:contain}
+.sub{margin-top:clamp(56px,7vw,84px)}
+.act{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.act li{border:2px solid var(--ink);border-radius:28px;padding:22px 20px}.act li{overflow:hidden}.act svg{display:block;height:112px;width:calc(100% + 40px);margin:-22px -20px 16px;padding:18px 0;background:var(--lines);border-bottom:2px solid var(--ink)}.act li:nth-child(even) svg{background:var(--dots)}.act p,.lvl p,.fin p{font-size:16px;line-height:1.7;margin-top:6px}.fin li{padding-top:34px!important}
+.board{max-width:680px;margin:0 auto 28px}.board img{border-radius:14px}.lvl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.lvl li{border:var(--edge);padding:18px 14px 22px;border-radius:18px}.lvl b{display:grid;place-items:center;width:54px;height:54px;border:var(--edge);border-radius:50%;background:var(--b);color:var(--f,var(--ink));font-size:27px;font-weight:900;line-height:1}.lvl h3{font-size:19px;margin-top:6px}
+.fin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.fin li{--t:var(--deep);border:var(--edge);background:linear-gradient(var(--t) 14px,var(--ink) 14px 16px,transparent 0);border-radius:28px;padding:24px}
+table{width:calc(100% - 44px);margin:0 22px 20px;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:9px 6px 9px 0;border-top:1px solid var(--sky)}th{font-weight:900}
+@media(max-width:960px){.act{grid-template-columns:repeat(2,minmax(0,1fr))}.lvl{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.act,.fin{grid-template-columns:1fr}.lvl{grid-template-columns:repeat(2,minmax(0,1fr))}table{font-size:14px}}
+.duo{display:flex;justify-content:center;gap:12px;margin:4px 0 24px}.duo img:first-child{transform:rotate(-9deg) translateY(4px)}.duo img:last-child{transform:rotate(7deg)}.duo img{display:block;height:140px;max-width:calc(50% - 6px);object-fit:contain;border-radius:6px}.duo.arch{margin:0 0 14px}.duo.arch img{transform:none;border-radius:50% 50% 0 0/36.4% 36.4% 0 0}.duo.res{margin:0 0 14px}.duo.res img{transform:none;width:112px;height:auto;max-width:calc(33.33% - 8px);border-radius:11%}.go{display:grid;place-items:center;width:92px;height:92px;margin:0 auto -4px;position:relative;z-index:1;border:3px solid var(--ink);border-radius:50%;background:#fff;font-size:20px;font-weight:900;line-height:1}.end{display:block;width:max-content;max-width:100%;text-align:center;margin:0 auto;padding:8px 24px;border:3px solid var(--ink);border-radius:26px;background:#fff;font-weight:700;position:relative}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,5vw,64px)}
+details{border:var(--edge);border-radius:18px}details+details{margin-top:10px}summary{display:flex;justify-content:space-between;align-items:center;min-height:60px;padding:8px 22px;font-weight:700;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;line-height:1}details[open] summary::after{content:"−"}details p{padding:0 22px 20px}
+@media(max-width:700px){.road{display:block}.road .way,.road .o{display:none}.road .s,.road .r2.s{margin:14px 0}.road .s::after{display:none}.faq{grid-template-columns:1fr}}
+</style>
+<section class="band" id="play"><div class="panel"><div class="hd"><h2>遊戲流程</h2><p>一邊湊齊資源，一邊幫助鄰里撐過村莊危機。交出手牌可以救大家，但留著才得以獲勝。</p></div>
+<span class="go">START</span><ol class="road"><li class="way" aria-hidden="true"><svg><path/><path/><path/></svg></li>
+<li class="a s r1"><div class="duo"><img data-i="back-role" alt="角色卡牌背面"><img data-i="r-merchant" alt="商人角色卡正面"></div><h3>開局準備</h3><p>每人抽 1 張角色卡並保密，再發 7 張資源卡。擲骰點數最大者為起始玩家。</p></li>
+<li class="b o r1" aria-hidden="true"><img data-i="o-flour" alt=""></li>
+<li class="b s r2"><div class="duo arch"><img data-i="back-event" alt="時代事件卡背面"><img data-i="e-roundup" alt="鹿窟山區大圍捕事件卡正面"></div><h3>翻開事件</h3><p>起始玩家翻開時代事件卡，宣告本回合需要的資源。</p></li>
+<li class="a o r2" aria-hidden="true"><img data-i="o-id" alt=""></li>
+<li class="a s r3"><div class="duo res"><img data-i="back-res" alt="資源卡牌背面"><img data-i="s-raincoat" alt="蓑衣資源卡正面"><img data-i="s-magazine" alt="黨外雜誌資源卡正面"></div><h3>輪流行動</h3><p>先抽 1 張牌，符合獲勝條件就能攤牌獲勝。<br>尚未湊齊，則從四種行動中選擇一種。</p></li>
+<li class="b o r3" aria-hidden="true"><img data-i="o-record" alt=""></li>
+<li class="b s r4"><svg viewBox="0 0 260 110" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round"><rect x="35" y="70" width="32" height="26" rx="6" fill="#E7F1AB"/><rect x="74" y="57" width="32" height="39" rx="6" fill="#D0D9F5"/><rect x="113" y="44" width="32" height="52" rx="6" fill="#95B1EE"/><rect x="152" y="31" width="32" height="65" rx="6" fill="#364C84"/><rect x="191" y="18" width="32" height="78" rx="6" fill="#333333"/></g></svg><h3>回合結算</h3><p>湊齊點數，危機解除。<br>沒湊齊點數，戒嚴警戒前進1格，並進行懲罰。</p></li>
+<li class="a o r4" aria-hidden="true"><img data-i="o-radio" alt=""></li>
+</ol><span class="end">換上一局最後出牌的開始，進入下一回合</span></div>
+<div class="in sub"><div class="hd"><h2>四種行動</h2><p>先抽牌，再進行。<br>當點數因公開支援提早湊滿時，後面的人只能選擇另外三種行動。</p></div><ul class="act"><li><svg viewBox="0 0 160 80" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="44" y="8" width="42" height="58" rx="7" fill="#95B1EE" transform="rotate(-8 65 37)"/><rect x="80" y="8" width="42" height="58" rx="7" fill="#95B1EE" transform="rotate(8 101 37)"/></g></svg><h3>公開支援</h3><p>打出對應的資源卡牌，解除場上危機。</p></li><li><svg viewBox="0 0 160 80" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="18" y="12" width="40" height="56" rx="7" fill="#E7F1AB"/><rect x="102" y="12" width="40" height="56" rx="7" fill="#D0D9F5"/><path d="M68 32H92L84 24M92 50H68L76 58" fill="none"/></g></svg><h3>私下交易</h3><p>指定一人，雙方各蓋 1 張牌交換。</p></li><li><svg viewBox="0 0 160 80" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M80 6L114 23V57L80 74L46 57V23Z" fill="#fff"/><path d="M46 23L80 40L114 23M80 40V74" fill="none"/></g><g fill="#333333"><ellipse cx="80" cy="23" rx="6.5" ry="3.6"/><ellipse cx="55.5" cy="37.5" rx="3" ry="4.4"/><ellipse cx="70.5" cy="59.5" rx="3" ry="4.4"/><ellipse cx="88.5" cy="61" rx="3" ry="4.4"/><ellipse cx="97" cy="48.500" rx="3" ry="4.4"/><ellipse cx="105.5" cy="36" rx="3" ry="4.4"/></g></svg><h3>鋌而走險</h3><p>骰到① ②拿1個嫌疑標記<br>骰到③ ④逃過一劫<br>骰到⑤ ⑥抽1張牌，再棄1張牌</p></li><li><svg viewBox="0 0 160 80" aria-hidden="true"><g stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M36 18H124V66H36Z" fill="#fff"/><path d="M36 18L80 48L124 18" fill="none"/><circle cx="80" cy="50" r="9" fill="#E7F1AB"/></g></svg><h3>匿名舉報</h3><p>棄 1 張舉報線索，讓任一玩家拿 1 個嫌疑標記。</p></li></ul></div>
+<div class="in sub"><div class="hd"><h2>戒嚴警戒格</h2><p>只要沒撐過危機，戒嚴警戒就上升1格。</p></div><button class="card board" id="board" type="button" aria-label="放大戒嚴警戒格"><img data-i="b-front" alt="戒嚴警戒格正面，六格由起始點走到大搜查"></button><ol class="lvl"><li style="--b:#EEF2FC"><b>0</b><h3>起始點</h3><p>一切如常。</p></li><li style="--b:#D0D9F5"><b>1</b><h3>深夜圍山</h3><p>封鎖開始。</p></li><li style="--b:#B3C5F2"><b>2</b><h3>茶園停擺</h3><p>所有人抽牌，並出一張民生資源卡。</p></li><li style="--b:#95B1EE"><b>3</b><h3>小臨檢</h3><p>嫌疑標記最多的人，由右手邊的玩家隨機抽 1 張手牌公開。</p></li><li style="--b:#6279B3;--f:#fff"><b>4</b><h3>被迫指認</h3><p>所有玩家同時將 1 張手牌傳給左邊的人。</p></li><li style="--b:#364C84;--f:#fff"><b>5</b><h3>大搜查</h3><p>遊戲結束，除了警察跟保防特務其餘全輸。</p></li></ol></div>
+<div class="in sub"><div class="hd"><h2>三種結局</h2></div><ul class="fin"><li><h3>有人湊齊 7 張</h3><p>符合角色卡牌獲勝條件。</p></li><li><h3>警戒走到第 5 格</h3><p>全面封鎖，保防特務和警察獲勝。</p></li><li><h3>16 張事件用完</h3><p>村民撐過所有危機，全體村民獲勝。</p></li></ul></div>
+<div class="in sub"><div class="faq"><div><h2>規則細節</h2><p style="margin-top:12px">玩家各自不知道彼此身份；商人、礦工、學生和茶農為村民。</p></div><div>
+<details open><summary>人數調整</summary><table><thead><tr><th>人數</th><th>村民</th><th>特務或警察</th><th>事件點數</th></tr></thead><tbody><tr><td>3 人</td><td>2</td><td>1</td><td>卡面 −2</td></tr><tr><td>4 人</td><td>3</td><td>1</td><td>卡面 −1</td></tr><tr><td>5 人</td><td>4</td><td>1</td><td>照卡面</td></tr><tr><td>6 人</td><td>4</td><td>2</td><td>卡面 +1</td></tr></tbody></table><p>事件需要兩種資源時，只調整點數較多的一種。</p></details>
+<details><summary>獲勝限制</summary><p>第一回合不能獲勝。持有嫌疑標記時，須先移除標記。</p></details>
+<details><summary>嫌疑標記累積</summary><p>累積 3 個時，公開角色卡並退回標記。特務或警察公開身分後，不再參與指認。</p></details>
+<details><summary>指認平手</summary><p>平手時無人獲得標記。事件卡註明「全場投票」時，最高票者獲得 2 個。</p></details>
+<details><summary>無危機的事件</summary><p>翻到「地下組織線索追緝」時，依卡面換牌。該回合警戒不上升，也不進行指認。</p></details></div></div></div></section>
+
+<style>
+footer{background:var(--lines) top/100% 14px no-repeat;color:var(--ink);padding:52px max(4vw,20px)}footer>div{max-width:1080px;margin:auto;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:28px}footer .logo{max-width:280px;color:var(--deep)}footer p{margin-top:12px;font-size:16px}footer a{display:flex;align-items:center;min-height:44px;text-decoration:none}
+@media(max-width:560px){footer>div{grid-template-columns:1fr 1fr}footer>div>div:first-child{grid-column:1/-1}}
+dialog{border:0;padding:0;background:none;color:#fff;max-width:none;max-height:none;width:100%;height:100%}dialog::backdrop{background:rgba(51,51,51,.95)}
+dialog[open]{display:grid;grid-template-columns:72px minmax(0,1fr) 72px;align-items:center;justify-items:center}dialog img{max-width:100%;max-height:86svh;width:auto;display:block}
+dialog button{width:56px;height:56px;border:2px solid #fff;border-radius:16px;background:var(--deep);font-size:24px;line-height:1}#shut{position:absolute;top:16px;right:16px;width:auto;padding:0 20px;font-size:17px;font-weight:700}
+@media(max-width:560px){dialog[open]{grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;padding:84px 16px 20px}dialog img{grid-column:1/-1;grid-row:1;max-height:70vh}}
+</style>
+<style>
+/* 各段底色：白、中性灰、薰衣草藍、深夜藍、炭灰交替，標題所在區塊都是單一底色 */
+.facts,#idea,#box{background:#fff}
+#roles{background:var(--pale)}#roles .who,#roles .line [aria-pressed=true]{background:#fff}
+#events{background:var(--ink);color:#fff}#events .hd h2{background:linear-gradient(var(--lemon),var(--lemon)) bottom/100% 4px no-repeat;padding:0 .1em .12em}#events .rail button{border-color:#6b6b6b}#events .rail img{filter:none;box-shadow:none}#events .pager button{color:var(--ink);border-color:#fff}#events .pager i{background:#fff}#events button:focus-visible,#events .rail:focus-visible{outline-color:var(--lemon)}
+#goods{padding-top:clamp(76px,9vw,112px)}
+#play>.sub:nth-of-type(3),#play>.sub:nth-of-type(5){--bg:var(--deep);padding-block:clamp(56px,7.5vw,92px);background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
+#play>.sub:nth-of-type(3) .hd{color:#fff}#play>.sub:nth-of-type(3) .hd h2{background:linear-gradient(var(--lemon),var(--lemon)) bottom/100% 4px no-repeat;padding:0 .1em .12em}#play>.sub:nth-of-type(3) .lvl li{background:#fff;border-color:#fff}#board:focus-visible{outline-color:var(--lemon)}
+#play>.sub:nth-of-type(5){--bg:#fff;margin-bottom:calc(-1*clamp(56px,7.5vw,92px))}
+</style>
+<footer><div><div><svg class="logo" viewBox="12 16 214 46" role="img" aria-label="鹿窟大圍捕"><use href="#logo" x="12" y="16" width="214" height="46"/></svg><p>1950 年代，鹿窟山區。</p></div><div><a href="#story">故事</a><a href="#history">歷史</a><a href="#roles">角色</a><a href="#events">事件</a></div><div><a href="#goods">資源</a><a href="#play">玩法</a><a href="#top">回到最上方</a></div></div></footer>
+<dialog id="big" aria-label="卡片放大檢視"><button id="bp" type="button" aria-label="上一張">←</button><img id="bi" alt=""><button id="bn" type="button" aria-label="下一張">→</button><button id="shut" type="button">關閉</button></dialog>
+<script src="cards.js"></script><script src="board.js"></script>
+<script>{
+const $=i=>document.getElementById(i);
+// 離開封面後，導覽列改為淺灰
+new IntersectionObserver(e=>document.querySelector('nav').classList.toggle('off',!e[0].isIntersecting),{rootMargin:'-64px 0px 0px'}).observe($('top'));
+// 封蠟形徽章
+$('scal').setAttribute('d','M'+Array.from({length:145},(_,i)=>{const a=i/144*Math.PI*2,r=65+4*Math.cos(a*18);return(70+r*Math.cos(a)).toFixed(1)+' '+(70+r*Math.sin(a)).toFixed(1)}).join('L')+'Z');
+$('curfew').onclick=e=>{const on=$('top').classList.toggle('night');e.currentTarget.textContent=on?'解除宵禁':'宵禁開始';e.currentTarget.setAttribute('aria-pressed',on)};
+
+// ---- 卡牌資料
+const C=window.CARDS||{},img=(k,a)=>`<img src="${C[k]||''}" alt="${a}">`;
+document.querySelectorAll('[data-i]').forEach(e=>e.src=C[e.dataset.i]||'');
+const kinds=[['民生資源','#E7F1AB'],['通行證件','repeating-linear-gradient(135deg,#95B1EE 0 4px,#fff 4px 8px)'],['禁書思想','radial-gradient(circle,#364C84 1.1px,transparent 1.5px) 0 0/6px 6px,radial-gradient(circle,#364C84 1.1px,transparent 1.5px) 3px 3px/6px 6px,#D0D9F5'],['舉報線索','#364C84']];
+const roles=[['merchant','商人',2,3,2,0],['miner','礦工',4,3,0,0],['student','學生',2,2,3,0],['farmer','茶農',4,3,0,0],['police','警察',2,2,1,2],['agent','保防特務',1,3,3,0]];
+const events=[['april6','四六事件校園整肅'],['underground','地下組織線索追緝'],['roundup','鹿窟山區大圍捕'],['custody','強制帶離秘密看管'],['confess','自首換取寬恕'],['labor','勞動力遭捕農事停擺'],['rice','幫忙挑米與借宿'],['curfew','深夜宵禁與街頭盤查'],['permit','出入境與通行管制'],['barter','私下物資交易'],['ration','物資配給米糧管制'],['tea','茶葉採收季與市集'],['film','首部台語電影上映'],['winnie','溫妮颱風暴雨肆虐'],['flood','豪雨淹水供電停止'],['ruisan','瑞三煤礦礦災']];
+const goods=[['flour','美援麵粉袋',0],['raincoat','蓑衣',0],['bicycle','腳踏車',0],['sweetpotato','蕃薯籤',0],['cabinet','菜櫥',0],['lamp','煤油燈',0],['toothpaste','黑人牙膏與明星花露水',0],['radio','真空管收音機',0],['id','國民身分證',1],['kmt','中國國民黨黨證書',1],['dependents','軍人眷屬身分補給證',1],['goodcitizen','良民證',1],['grain','購糧證',1],['mountain','入山許可證',1],['homeletter','海外家書',2],['leaflet','油印傳單',2],['magazine','黨外雜誌',2],['record','禁歌黑膠',2],['informant','線民密報',3],['photo','監視照片',3],['letter','匿名檢舉信',3]];
+// 放大檢視
+let set=[],at=0;const big=$('big');
+const view=n=>{at=(n+set.length)%set.length;$('bi').src=C[set[at][0]]||'';$('bi').alt=set[at][1];$('bi').style.borderRadius=set[at][0][0]==='e'?'50% 50% 0 0/36.4% 36.4% 0 0':set[at][0][0]==='s'?'11%':'8px';$('bi').style.height=set[at][0][0]==='s'?'min(70svh,86vw)':'86svh';$('bi').style.objectFit='contain'};
+const open=(s,n)=>{set=s;view(n);big.showModal()};
+$('bp').onclick=()=>view(at-1);$('bn').onclick=()=>view(at+1);$('shut').onclick=()=>big.close();big.onclick=e=>{if(e.target===big)big.close()};
+big.onkeydown=e=>{if(e.key==='ArrowLeft')view(at-1);if(e.key==='ArrowRight')view(at+1)};
+$('board').onclick=()=>open([['b-front','戒嚴警戒格正面'],['back-alert','戒嚴警戒格背面']],0);
+// 角色
+const rs=roles.map(r=>['r-'+r[0],r[1]+'角色卡']);
+$('line').innerHTML=roles.map((r,i)=>`<button type="button" data-n="${i}">${img('c-'+r[0],'')}<b>${r[1]}</b></button>`).join('');
+const pick=n=>{const r=roles[n];[...$('line').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
+$('who').innerHTML=`<button class="card" type="button" aria-label="放大${r[1]}角色卡">${img('r-'+r[0],r[1]+'角色卡')}</button><div><h3>${r[1]}</h3><p>獲勝條件：湊齊 ${r[2]+r[3]+r[4]+r[5]} 點資源</p><ul class="need">${kinds.map((k,i)=>r[i+2]?`<li>${k[0]}<span style="--c:${k[1]}">${'<i></i>'.repeat(r[i+2])}</span><em>× ${r[i+2]}</em></li>`:'').join('')}</ul></div>`;
+$('who').querySelector('button').onclick=()=>open(rs,n)};
+$('line').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.n)};pick(0);
+// 事件
+const es=events.map(e=>['e-'+e[0],e[1]]),rail=$('rail');
+rail.innerHTML=es.map((e,i)=>`<button type="button" data-n="${i}">${img(e[0],e[1])}</button>`).join('');
+rail.addEventListener('scroll',()=>{const w=rail.children[0].offsetWidth,end=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-4;$('now').textContent=end?events.length:Math.round(rail.scrollLeft/w)+1},{passive:true});
+rail.onclick=e=>{const b=e.target.closest('button');if(b)open(es,+b.dataset.n)};
+const step=d=>rail.scrollBy({left:d*(rail.children[1].offsetLeft-rail.children[0].offsetLeft)*2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);rail.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}};
+// 資源
+const count=[32,24,16,12];
+$('tabs').innerHTML=kinds.map((k,i)=>`<button type="button" data-n="${i}">${k[0]} ${count[i]} 張</button>`).join('');
+let gs=[];const kind=n=>{[...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));gs=goods.filter(g=>g[2]===n).map(g=>['s-'+g[0],g[1]]);$('grid').innerHTML=gs.map((g,i)=>`<button class="card" type="button" data-n="${i}">${img(g[0],g[1])}</button>`).join('')};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)kind(+b.dataset.n)};$('grid').onclick=e=>{const b=e.target.closest('button');if(b)open(gs,+b.dataset.n)};kind(0);
+// 彎曲的路：依每張步驟卡的位置左右擺動，尺寸改變時重畫
+const road=document.querySelector('.road'),way=road.querySelector('.way');
+const bend=()=>{const w=way.clientWidth,h=way.clientHeight;if(!w)return;let x=w/2,y=-4,d=`M${x} ${y}`;
+[...[...road.querySelectorAll('.s')].map(s=>[s.classList.contains('a')?38:w-38,s.offsetTop+s.offsetHeight/2]),[w/2,h+34]].forEach(([a,b])=>{const k=(b-y)*.5;d+=`C${x} ${y+k} ${a} ${b-k} ${a} ${b}`;x=a;y=b});
+way.querySelectorAll('path').forEach(p=>p.setAttribute('d',d))};
+new ResizeObserver(bend).observe(road);
+}</script></body></html>
+
